@@ -138,6 +138,10 @@ Bot prefix: **`,`** *(comma — `.menu` and other dot commands will not work)*
 ## Links
 
 - **Telegram Bot:** [`@nullsocietyBot`](https://t.me/nullsocietyBot)
+## Links
+
+- **Telegram Bot:** [`@nullsocietyBot`](https://t.me/nullsocietyBot)
+- **WhatsApp Channel (Updates & Downtime Alerts):** [Join NULL SOCIETY Channel](https://whatsapp.com/channel/0029VbEPHzP4o7qKRE7vmR0G)
 - **Team:** **NULL SOCIETY**
 - **Support & Bug Reports:** Open an issue in this repository for pairing issues, crashes that fail to recover, or feature questions.
 
